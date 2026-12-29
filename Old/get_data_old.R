@@ -1,11 +1,5 @@
 #!/usr/bin/env Rscript
 # Goat River observations, VIC simulations and climate records
-#
-#   Rscript get_data.R
-#   Rscript get_data.R --input=study_inputs --refresh
-#
-# Keep analysis.R beside this script. Both use the same file readers,
-# model names, climate calendars and station coordinates.
 
 project_dir <- local({
   paths <- unlist(lapply(rev(sys.frames()), function(frame) {
