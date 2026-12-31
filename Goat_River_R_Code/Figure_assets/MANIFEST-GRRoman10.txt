@@ -1,0 +1,15 @@
+GR Roman 10
+28 December 2026
+
+GRRoman10-Regular.otf and GRRoman10-Bold.otf are unmaintained derivatives
+of Latin Modern Roman 10 Regular and Bold by B. Jackowski and J. M. Nowacki.
+The two renamed faces retain the Roman outlines and spacing. They add τ, χ,
+≤ and ≥ with their widths from Latin Modern Math by B. Jackowski,
+P. Strzelczyk and P. Pianowski. The original authors do not maintain these
+derived fonts. Both files are distributed under the GUST Font License.
+
+Original distributions and sources
+https://mirrors.ctan.org/fonts/lm.zip
+https://mirrors.ctan.org/fonts/lm-math.zip
+
+The original licences are in Roman-license.txt and Math-license.txt.
